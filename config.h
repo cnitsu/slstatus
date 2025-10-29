@@ -66,5 +66,10 @@ static const char unknown_str[] = "n/a";
  */
 static const struct arg args[] = {
 	/* function format          argument */
-	{ datetime, "%s",           "%F %T" },
+	{ run_command, "[ %s] ", "uname -r | awk -F '-' '{print $1}'" },
+	{ cpu_perc, "[ %s%%  ", NULL },
+	{ ram_perc, " %s%%  ", NULL },
+	{ battery_perc, " %s%%  ", "BAT0" },
+	{ battery_state, " %s] ", "BAT0" },
+	{ datetime, "󱑆 %s",           "%F %T" },
 };

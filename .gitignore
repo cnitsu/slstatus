@@ -1,0 +1,4 @@
+slstatus
+*.o
+patches/
+*.orig
